@@ -16,7 +16,6 @@ const TopBar = () => {
   const colorMode=useContext(ColorModeContext);
   return (
     <Box display='flex' justifyContent='space-between' p={2}>
-{/* Search Bar */}
       <IconButton></IconButton>
     </Box>
   )
